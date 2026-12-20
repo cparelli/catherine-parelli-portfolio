@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catherine Parelli's biomedical engineering portfolio.">
+  <meta name="theme-color" content="#F8F6EF">
+  <title>Catherine Parelli — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#about">Catherine Parelli</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/cparelli" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/catherine-parelli-2a91a9366/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro section-shell" id="about" aria-labelledby="intro-title">
+      <div class="profile-frame">
+        <img src="assets/profile.png" alt="Catherine Parelli" width="1373" height="1145">
+      </div>
+      <div class="intro-copy">
+        <h1 id="intro-title">Hi, I'm Catherine Parelli.</h1>
+        <p>I'm a junior at Stevens Institute of Technology majoring in Biomedical Engineering and minoring in Software Engineering.</p>
+      </div>
+    </section>
+
+    <section class="projects-section section-shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-title">
+        <div>
+          <p class="section-kicker">Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <p class="project-count" id="project-count" aria-live="polite">Loading projects…</p>
+      </div>
+
+      <div class="project-controls">
+        <div class="category-tabs" role="group" aria-label="Filter projects by category">
+          <button type="button" class="category-tab is-active" data-category="all" aria-pressed="true">All</button>
+          <button type="button" class="category-tab" data-category="Research" aria-pressed="false">Research</button>
+          <button type="button" class="category-tab" data-category="Biomedical Engineering" aria-pressed="false">Biomedical Engineering</button>
+          <button type="button" class="category-tab" data-category="Computational Modeling" aria-pressed="false">Computational Modeling</button>
+          <button type="button" class="category-tab" data-category="Software Development" aria-pressed="false">Software Development</button>
+        </div>
+        <label class="search-control">
+          <span class="visually-hidden">Search projects</span>
+          <input id="filter-input" type="search" placeholder="Search projects" autocomplete="off">
+        </label>
+      </div>
+
+      <p class="load-message" id="project-message" role="status" hidden></p>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="skills-section section-shell" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="skills-groups">
+        <div>
+          <h3>Technical</h3>
+          <ul>
+            <li>MATLAB</li>
+            <li>Simulink</li>
+            <li>SolidWorks</li>
+            <li>COMSOL</li>
+            <li>GitHub</li>
+            <li>Python</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>3D printing</li>
+            <li>Microsoft Excel</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Research</h3>
+          <ul>
+            <li>Laser speckle imaging</li>
+            <li>Optical system setup</li>
+            <li>Image acquisition</li>
+            <li>Signal processing</li>
+            <li>Image analysis</li>
+            <li>Data analysis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <p>© <span id="current-year"></span> Catherine Parelli</p>
+  </footer>
+</body>
+</html>

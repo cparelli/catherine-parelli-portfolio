@@ -1,0 +1,22 @@
+# Credentials
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases
+*.db
+instance/
+
+# Deployment
+.vercel/
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db

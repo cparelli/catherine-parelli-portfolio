@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Laser Speckle Imaging",
+    "categories": ["Research"],
+    "summary": "Used MATLAB to collect and analyze laser speckle images of blood-flow changes. The work applied image analysis techniques to research data.",
+    "technologies": ["MATLAB"],
+    "technicalSkills": ["Laser speckle imaging", "Image analysis", "Data analysis"]
+  },
+  {
+    "id": 2,
+    "title": "VR Myoelectric Control",
+    "categories": ["Research"],
+    "summary": "Contributed to processing muscle-signal data for a virtual reality research project. The work supported analysis of myoelectric control.",
+    "technicalSkills": ["Muscle signal processing", "Signal processing"]
+  },
+  {
+    "id": 3,
+    "title": "3D Printed Bone Scaffold",
+    "categories": ["Biomedical Engineering", "Computational Modeling"],
+    "summary": "Designed a 3D-printed bone scaffold in SolidWorks. The scaffold was evaluated using finite element analysis.",
+    "technologies": ["SolidWorks", "3D printing"],
+    "technicalSkills": ["Finite element analysis", "Mechanical design"]
+  },
+  {
+    "id": 4,
+    "title": "EEG Brainwave Analysis",
+    "categories": ["Research"],
+    "summary": "Analyzed EEG data to study brain activity during cognitive tasks. The project used signal and data analysis methods.",
+    "technicalSkills": ["EEG data analysis", "Signal processing", "Data analysis"]
+  },
+  {
+    "id": 5,
+    "title": "Coronary Stent Simulation",
+    "categories": ["Biomedical Engineering", "Computational Modeling"],
+    "summary": "Used COMSOL to simulate balloon-expandable coronary stent deformation. Evaluated stress distribution, dogboning, foreshortening, and radial recoil.",
+    "technologies": ["COMSOL"],
+    "technicalSkills": ["Finite element analysis", "Mechanical simulation"]
+  },
+  {
+    "id": 6,
+    "title": "Dental Implant Coatings",
+    "categories": ["Research", "Biomedical Engineering"],
+    "summary": "Conducted a comparative literature review evaluating chitosan-hydroxyapatite coatings on titanium dental implants.",
+    "technicalSkills": ["Literature review", "Biomedical materials"]
+  },
+  {
+    "id": 7,
+    "title": "Polymer Film Characterization",
+    "categories": ["Biomedical Engineering", "Research"],
+    "summary": "Evaluated alginate and PCL films through swelling, degradation, and cytotoxicity testing. Applied statistical analysis and ImageJ for characterization.",
+    "technologies": ["ImageJ"],
+    "technicalSkills": ["Statistical analysis", "Cytotoxicity testing", "Image analysis"]
+  },
+  {
+    "id": 8,
+    "title": "Art Portfolio Website",
+    "categories": ["Software Development"],
+    "summary": "Developed an art portfolio website using HTML, CSS, JavaScript, Flask, SQLite, REST APIs, and OpenAI API integration.",
+    "technologies": ["HTML", "CSS", "JavaScript", "Flask", "SQLite", "REST APIs", "OpenAI API"]
+  }
+]
