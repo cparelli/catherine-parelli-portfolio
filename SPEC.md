@@ -18,7 +18,7 @@ Create a polished, minimal portfolio for Catherine Parelli, a junior at Stevens 
 - Link to Projects, About, Skills, GitHub, and LinkedIn.
 - Link LinkedIn directly to `https://www.linkedin.com/in/catherine-parelli-2a91a9366/`.
 - Use this introduction: “Hi, I'm Catherine Parelli. I'm a junior at Stevens Institute of Technology majoring in Biomedical Engineering and minoring in Software Engineering.”
-- Show `assets/profile.png` in a circular frame approximately 220–250px in diameter, with a subtle sage border.
+- Show `assets/profile.jpg` in a circular frame approximately 220–250px in diameter, with a subtle sage border.
 - Preserve the image proportions without stretching and position the crop to show Catherine's face and upper shoulders. Do not add a background, caption, or heavy shadow to the portrait.
 
 ### Projects
